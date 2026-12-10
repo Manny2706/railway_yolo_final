@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+last.pt
+*.pkl
+.DS_Store

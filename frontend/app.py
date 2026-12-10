@@ -1,14 +1,16 @@
+import os
+import io
+
 import requests
 import streamlit as st
 from PIL import Image
-import io
 
 
 # --------------------------------------------------
 # Configuration
 # --------------------------------------------------
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
 
 
 # --------------------------------------------------
